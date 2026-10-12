@@ -1,0 +1,47 @@
+[project]
+name = "mr26-assignment-2"
+version = "1.0"
+description = "Python packages for MR26 Assignment 2"
+requires-python = "==3.11.*"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pillow",
+    "open3d",
+    "torch",
+    "lietorch",
+    "evo",
+    "jupyterlab",
+    "ipykernel",
+]
+
+[tool.uv]
+package = false
+# torch has no wheels for Intel Macs any more.
+environments = [
+    "sys_platform == 'linux'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "sys_platform == 'win32'",
+]
+
+[tool.uv.sources]
+# The CPU build. The default Linux wheel brings about 3 GB of CUDA libraries.
+torch = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
+# Krish's fork of princeton-vl/lietorch, which builds without CUDA.
+lietorch = { git = "https://github.com/MostlyKIGuess/lietorch.git", rev = "67aa8840d762c78c4b125ef259a9899eecb58947" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+# LieTorch's setup.py imports torch, and its extension must be built against
+# the same torch the notebook runs.
+[tool.uv.extra-build-dependencies]
+lietorch = [{ requirement = "torch", match-runtime = true }]
+
+[[tool.uv.dependency-metadata]]
+name = "lietorch"
+version = "0.2"
+requires-dist = ["torch"]
