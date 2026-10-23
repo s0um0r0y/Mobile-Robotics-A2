@@ -6,5 +6,6 @@
         "/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python",
         "/opt/ros/jazzy/opt/gz_math_vendor/lib/python",
         "/opt/ros/jazzy/lib/python3.12/site-packages"
-    ]
+    ],
+    "cmake.sourceDirectory": "/home/soumoroy/Downloads/A2/g2o"
 }
