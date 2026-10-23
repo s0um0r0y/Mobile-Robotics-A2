@@ -1,0 +1,59 @@
+# Used Compiler: GNU /usr/bin/c++
+
+Read input from results/q3_outlier_init.g2o
+Loaded 120 vertices
+Loaded 142 edges
+# graph is fixed by priors or already fixed vertex
+# Preparing robust error function ... done.
+Initial chi2 = 1172945.094511
+iteration= 0	 chi2= 1589.443732	 time= 0.000276309	 cumTime= 0.000276309	 edges= 142	 schur= 0
+iteration= 1	 chi2= 624.371924	 time= 7.8117e-05	 cumTime= 0.000354426	 edges= 142	 schur= 0
+iteration= 2	 chi2= 320.485617	 time= 7.5842e-05	 cumTime= 0.000430268	 edges= 142	 schur= 0
+iteration= 3	 chi2= 270.419768	 time= 8.1473e-05	 cumTime= 0.000511741	 edges= 142	 schur= 0
+iteration= 4	 chi2= 258.710309	 time= 7.451e-05	 cumTime= 0.000586251	 edges= 142	 schur= 0
+iteration= 5	 chi2= 256.617064	 time= 7.5181e-05	 cumTime= 0.000661432	 edges= 142	 schur= 0
+iteration= 6	 chi2= 256.584380	 time= 7.3628e-05	 cumTime= 0.00073506	 edges= 142	 schur= 0
+iteration= 7	 chi2= 256.584192	 time= 7.3558e-05	 cumTime= 0.000808618	 edges= 142	 schur= 0
+iteration= 8	 chi2= 256.584184	 time= 7.3428e-05	 cumTime= 0.000882046	 edges= 142	 schur= 0
+iteration= 9	 chi2= 256.584184	 time= 7.3057e-05	 cumTime= 0.000955103	 edges= 142	 schur= 0
+iteration= 10	 chi2= 256.584183	 time= 7.3107e-05	 cumTime= 0.00102821	 edges= 142	 schur= 0
+iteration= 11	 chi2= 256.584183	 time= 7.3519e-05	 cumTime= 0.00110173	 edges= 142	 schur= 0
+iteration= 12	 chi2= 256.584183	 time= 7.3108e-05	 cumTime= 0.00117484	 edges= 142	 schur= 0
+iteration= 13	 chi2= 256.584183	 time= 7.8858e-05	 cumTime= 0.0012537	 edges= 142	 schur= 0
+iteration= 14	 chi2= 256.584183	 time= 7.3237e-05	 cumTime= 0.00132693	 edges= 142	 schur= 0
+iteration= 15	 chi2= 256.584183	 time= 7.2737e-05	 cumTime= 0.00139967	 edges= 142	 schur= 0
+iteration= 16	 chi2= 256.584183	 time= 7.3128e-05	 cumTime= 0.0014728	 edges= 142	 schur= 0
+iteration= 17	 chi2= 256.584183	 time= 7.2797e-05	 cumTime= 0.00154559	 edges= 142	 schur= 0
+iteration= 18	 chi2= 256.584183	 time= 7.3087e-05	 cumTime= 0.00161868	 edges= 142	 schur= 0
+iteration= 19	 chi2= 256.584183	 time= 7.3398e-05	 cumTime= 0.00169208	 edges= 142	 schur= 0
+iteration= 20	 chi2= 256.584183	 time= 7.5452e-05	 cumTime= 0.00176753	 edges= 142	 schur= 0
+iteration= 21	 chi2= 256.584183	 time= 7.3107e-05	 cumTime= 0.00184064	 edges= 142	 schur= 0
+iteration= 22	 chi2= 256.584183	 time= 7.3448e-05	 cumTime= 0.00191409	 edges= 142	 schur= 0
+iteration= 23	 chi2= 256.584183	 time= 7.8408e-05	 cumTime= 0.00199249	 edges= 142	 schur= 0
+iteration= 24	 chi2= 256.584183	 time= 7.3177e-05	 cumTime= 0.00206567	 edges= 142	 schur= 0
+iteration= 25	 chi2= 256.584183	 time= 7.3077e-05	 cumTime= 0.00213875	 edges= 142	 schur= 0
+iteration= 26	 chi2= 256.584183	 time= 7.3328e-05	 cumTime= 0.00221208	 edges= 142	 schur= 0
+iteration= 27	 chi2= 256.584183	 time= 8.2615e-05	 cumTime= 0.00229469	 edges= 142	 schur= 0
+iteration= 28	 chi2= 256.584183	 time= 7.2857e-05	 cumTime= 0.00236755	 edges= 142	 schur= 0
+iteration= 29	 chi2= 256.584183	 time= 7.3307e-05	 cumTime= 0.00244086	 edges= 142	 schur= 0
+iteration= 30	 chi2= 256.584183	 time= 7.3518e-05	 cumTime= 0.00251437	 edges= 142	 schur= 0
+iteration= 31	 chi2= 256.584183	 time= 7.3237e-05	 cumTime= 0.00258761	 edges= 142	 schur= 0
+iteration= 32	 chi2= 256.584183	 time= 7.3739e-05	 cumTime= 0.00266135	 edges= 142	 schur= 0
+iteration= 33	 chi2= 256.584183	 time= 8.9268e-05	 cumTime= 0.00275062	 edges= 142	 schur= 0
+iteration= 34	 chi2= 256.584183	 time= 7.6584e-05	 cumTime= 0.0028272	 edges= 142	 schur= 0
+iteration= 35	 chi2= 256.584183	 time= 7.3388e-05	 cumTime= 0.00290059	 edges= 142	 schur= 0
+iteration= 36	 chi2= 256.584183	 time= 7.439e-05	 cumTime= 0.00297498	 edges= 142	 schur= 0
+iteration= 37	 chi2= 256.584183	 time= 7.8177e-05	 cumTime= 0.00305316	 edges= 142	 schur= 0
+iteration= 38	 chi2= 256.584183	 time= 7.3819e-05	 cumTime= 0.00312698	 edges= 142	 schur= 0
+iteration= 39	 chi2= 256.584183	 time= 7.8137e-05	 cumTime= 0.00320511	 edges= 142	 schur= 0
+iteration= 40	 chi2= 256.584183	 time= 7.3809e-05	 cumTime= 0.00327892	 edges= 142	 schur= 0
+iteration= 41	 chi2= 256.584183	 time= 7.2977e-05	 cumTime= 0.0033519	 edges= 142	 schur= 0
+iteration= 42	 chi2= 256.584183	 time= 7.3308e-05	 cumTime= 0.00342521	 edges= 142	 schur= 0
+iteration= 43	 chi2= 256.584183	 time= 9.4157e-05	 cumTime= 0.00351936	 edges= 142	 schur= 0
+iteration= 44	 chi2= 256.584183	 time= 7.8097e-05	 cumTime= 0.00359746	 edges= 142	 schur= 0
+iteration= 45	 chi2= 256.584183	 time= 7.5662e-05	 cumTime= 0.00367312	 edges= 142	 schur= 0
+iteration= 46	 chi2= 256.584183	 time= 7.5442e-05	 cumTime= 0.00374856	 edges= 142	 schur= 0
+iteration= 47	 chi2= 256.584183	 time= 7.442e-05	 cumTime= 0.00382298	 edges= 142	 schur= 0
+iteration= 48	 chi2= 256.584183	 time= 7.5852e-05	 cumTime= 0.00389884	 edges= 142	 schur= 0
+iteration= 49	 chi2= 256.584183	 time= 7.3558e-05	 cumTime= 0.00397239	 edges= 142	 schur= 0
+saving results/q3_outlier_cauchy.g2o ... done.
